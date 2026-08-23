@@ -11,7 +11,6 @@ export class ShelfRenderer {
             <h2 class="shelf-title">${shelf.title}</h2>
             <div class="shelf-games"></div>
         `;
-
         const gamesContainer = shelfElement.querySelector(".shelf-games");
 
         shelf.games.forEach(game => {

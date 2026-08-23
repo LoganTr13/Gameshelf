@@ -1,6 +1,17 @@
 {
     "shelves": [
         {
+            "title": "Em Live",
+            "games": [
+                {
+                    "id": 1,
+                    "name": "Drakengard 3",
+                    "coverImage":"./assets/images/games/ghostrider/cover.png"
+
+                }
+            ]
+        },
+        {
             "title": "Finalizados",
             "games": [
                 {

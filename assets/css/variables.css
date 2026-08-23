@@ -1,25 +1,22 @@
 :root {
 
     /* Cores */
-    --color-background: #1a1a1a;
-
-    --color-shelf: #2b1d14;
-    --color-shelf-shadow: rgba(0, 0, 0, 0.3);
-
+    --color-background: #1A1816;
+    --color-shelf: #242220;
     --color-text-primary: #ffffff;
     --color-text-secondary: #b8b8b8;
-
     --color-card-shadow: rgba(0, 0, 0, 0.4);
 
     /* Espaçamento */
     --spacing-xs: 4px;
     --spacing-sm: 8px;
     --spacing-md: 16px;
-    --spacing-lg: 24px;
+    --spacing-lg: 24px 2em;
     --spacing-xl: 40px;
+    --spacing-sg: 14px 0 0;
 
     /* Bordas */
-    --border-radius-sm: 4px;
+    --border-radius-sm: 4px;    
     --border-radius-md: 10px;
 
     /* Transições */
@@ -27,9 +24,7 @@
     --transition-medium: 0.3s ease;
 
     /* Capas de jogo */
-    --game-spine-width: .9em;
-    --game-spine-height: 14em;
-
+    --game-card-height: 14vw;
+    --game-card-margin: .3px 5px;
     --game-cover-width: auto;
-
 }

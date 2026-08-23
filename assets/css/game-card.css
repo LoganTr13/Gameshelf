@@ -1,46 +1,27 @@
 .game-card {
-    width: var(--game-spine-width);
-    height: var(--game-spine-height);
-
-    margin: .3px .5px;
-
-    cursor: pointer;
-
-    transition:
-        transform var(--transition-fast);
-    
+    height: var(--game-card-height);
+    margin: var(--game-card-margin);
+    transition: transform var(--transition-fast);
+    cursor: pointer;    
     display: flex;
 
 }
-
-.game-card:hover {
-    transform: translateY(5px);
+.game-card img {
+    border-radius: var(--border-radius-md);
 }
-
-.game-spine,
+.game-card:hover {
+    transform: translateY(.5em);
+}
 .game-cover {
     height: 100%;
-
     object-fit: cover;
-
-    transition:
-        opacity var(--transition-medium);
+    transition: opacity var(--transition-medium);
 
 }
 
 .game-cover {
-
     width: var(--game-cover-width);
-
     pointer-events: none;
-    
-    opacity: 0;
+    box-shadow: 0 10px 25px var(--color-card-shadow);
 
-    box-shadow:
-        0 10px 25px var(--color-card-shadow);
-
-}
-
-.game-card:hover .game-cover {
-    opacity: 1;
 }
