@@ -4,18 +4,19 @@
             "title": "Em Live",
             "games": [
                 {
-                    "id": 1,
                     "name": "Hollow Knight",
                     "coverImage": "./assets/images/games/hollow-knight.jpg",
-                    "status": "Pausado",
-                    "type:":"Live"
+                    "status": "Pausado"
                 },
                 {
-                    "id": 2,
                     "name": "Drakengard 3",
                     "coverImage": "./assets/images/games/drakengard-3.png",
-                    "status": "Pausado",
-                    "type:":"Live"
+                    "status": "Pausado"
+                },
+                {
+                    "name": "Ultrakill - Novo Capitulo",
+                    "coverImage":"./assets/images/games/ultrakill.jpg",
+                    "status":"Pausado"
                 }
             ]
         },
@@ -23,39 +24,40 @@
             "title": "Proximos",
             "games": [
                 {
-                    "id": 3,
                     "name": "Alien Isolation",
-                    "coverImage": "./assets/images/games/alien-isolation.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/alien-isolation.jpg"
                 },
                 {
-                    "id": 4,
                     "name": "Persona 3",
-                    "coverImage": "./assets/images/games/persona-3.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/persona-3.png"
                 },
                 {
-                    "id": 5,
                     "name": "Resident Evil 4",
-                    "coverImage": "./assets/images/games/resident-evil-4.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/resident-evil-4.jpg"
                 },
                 {
-                    "id": 6,
                     "name": "Half-Life 2 Episode One",
-                    "coverImage": "./assets/images/games/half-life-2-episode-one.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/half-life-2-episode-one.jpg"
                 },
                 {
-                    "id": 7,
                     "name": "Half-Life 2 Episode Two",
-                    "coverImage": "./assets/images/games/half-life-2-episode-two.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/half-life-2-episode-two.jpg"
+                },
+                {
+                    "name":"Resident Evil 7",
+                    "coverImage": "./assets/images/games/resident-evil-7.jpg"
+                },
+                {
+                    "name":"Enigma do Medo",
+                    "coverImage": "./assets/images/games/enigma-do-medo.png"
+                },
+                {
+                    "name":"Gris",
+                    "coverImage": "./assets/images/games/gris.png"
+                },
+                {
+                    "name":"The Big Catch: Tacklebox",
+                    "coverImage": "./assets/images/games/The-Big-Catch-Tacklebox.png"
                 }
             ]
         },
@@ -63,193 +65,117 @@
             "title": "Finalizados",
             "games": [
                 {
-                    "id": 8,
                     "name": "Detroit Become Human",
-                    "coverImage": "./assets/images/games/detroit-become-human.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/detroit-become-human.png"
                 },
                 {
-                    "id": 9,
                     "name": "Half-Life",
-                    "coverImage": "./assets/images/games/half-life.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/half-life.jpg"
                 },
                 {
-                    "id": 10,
                     "name": "Half-Life 2",
-                    "coverImage": "./assets/images/games/half-life-2.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/half-life-2.jpg"
                 },
                 {
-                    "id": 11,
                     "name": "Ghost Rider (PS2)",
-                    "coverImage": "./assets/images/games/ghost-rider-ps2.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/ghost-rider-ps2.png"
                 },
                 {
-                    "id": 12,
                     "name": "Black (PS2)",
-                    "coverImage": "./assets/images/games/black-ps2.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/black-ps2.png"
                 },
                 {
-                    "id": 13,
                     "name": "Wall-E (PS2)",
-                    "coverImage": "./assets/images/games/wall-e-ps2.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/wall-e-ps2.png"
                 },
                 {
-                    "id": 14,
                     "name": "The Incredibles: Rise of the Underminer (PS2)",
-                    "coverImage": "./assets/images/games/the-incredibles-rise-of-the-underminer-ps2.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/the-incredibles-rise-of-the-underminer-ps2.png"
                 },
                 {
-                    "id": 15,
                     "name": "Transformers: Revenge of the Fallen (PS2)",
-                    "coverImage": "./assets/images/games/transformers-revenge-of-the-fallen-ps2.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/transformers-revenge-of-the-fallen-ps2.jpg"
                 },
                 {
-                    "id": 16,
                     "name": "Illusion Carnival",
-                    "coverImage": "./assets/images/games/illusion-carnival.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/illusion-carnival.jpg"
                 },
                 {
-                    "id": 17,
                     "name": "Psychopomp",
-                    "coverImage": "./assets/images/games/psychopomp.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/psychopomp.png"
                 },
                 {
-                    "id": 18,
                     "name": "A Way Out",
-                    "coverImage": "./assets/images/games/a-way-out.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/a-way-out.png"
                 },
                 {
-                    "id": 19,
                     "name": "Undertale",
-                    "coverImage": "./assets/images/games/undertale.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/undertale.png"
                 },
                 {
-                    "id": 20,
                     "name": "Doki Doki Literature Club",
-                    "coverImage": "./assets/images/games/doki-doki-literature-club.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/doki-doki-literature-club.png"
                 },
                 {
-                    "id": 21,
                     "name": "The Cabin Factory",
-                    "coverImage": "./assets/images/games/the-cabin-factory.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/the-cabin-factory.jpg"
                 },
                 {
-                    "id": 22,
                     "name": "Stray",
-                    "coverImage": "./assets/images/games/stray.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/stray.jpg"
                 },
                 {
-                    "id": 23,
                     "name": "Slay the Princess",
-                    "coverImage": "./assets/images/games/slay-the-princess.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/slay-the-princess.png"
                 },
                 {
-                    "id": 24,
-                    "name": "REFLEXIA",
-                    "coverImage": "./assets/images/games/reflexia.png",
-                    "status": "",
-                    "type:":"Live"
-                },
-                {
-                    "id": 25,
                     "name": "A Quiet Place: The Road Ahead",
-                    "coverImage": "./assets/images/games/a-quiet-place-the-road-ahead.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/a-quiet-place-the-road-ahead.jpg"
                 },
                 {
-                    "id": 26,
                     "name": "Poppy Playtime",
-                    "coverImage": "./assets/images/games/poppy-playtime.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/poppy-playtime.png"
                 },
                 {
-                    "id": 27,
                     "name": "Poppy Playtime 2",
-                    "coverImage": "./assets/images/games/poppy-playtime-2.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/poppy-playtime-2.png"
                 },
                 {
-                    "id": 28,
                     "name": "Outlast",
-                    "coverImage": "./assets/images/games/outlast.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/outlast.png"
                 },
                 {
-                    "id": 29,
                     "name": "Outlast 2",
-                    "coverImage": "./assets/images/games/outlast-2.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/outlast-2.jpg"
                 },
                 {
-                    "id": 30,
                     "name": "No, I'm not human",
-                    "coverImage": "./assets/images/games/no-i-m-not-human.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/no-i-m-not-human.png"
                 },
                 {
-                    "id": 31,
                     "name": "MiSide",
-                    "coverImage": "./assets/images/games/miside.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/miside.png"
                 },
                 {
-                    "id": 32,
                     "name": "ENA: Dream BBQ",
-                    "coverImage": "./assets/images/games/ena-dream-bbq.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/ena-dream-bbq.png"
                 },
                 {
-                    "id": 33,
                     "name": "Control, I'm not coming back",
-                    "coverImage": "./assets/images/games/control-i-m-not-coming-back.png",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/control-i-m-not-coming-back.png"
                 },
                 {
-                    "id": 34,
                     "name": "Clap Clap",
-                    "coverImage": "./assets/images/games/clap-clap.jpg",
-                    "status": "",
-                    "type:":"Live"
+                    "coverImage": "./assets/images/games/clap-clap.jpg"
+                },
+                {
+                    "name": "Bioshock",
+                    "coverImage": "./assets/images/games/bioshock-infinite.png"
+                },
+                {
+                    "id":36,
+                    "name":"A Hat in Time",
+                    "coverImage":"./assets/images/games/a-hat-in-time.png"
                 }
             ]
         },
