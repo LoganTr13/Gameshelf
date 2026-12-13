@@ -1,21 +1,97 @@
 .shelf {
-
+ 
     background: var(--color-shelf);
     padding: var(--spacing-lg);
     border-radius: var(--border-radius-md);
     box-shadow: inset 10px 0 0 red;
-
+ 
 }
-
+ 
+.shelf-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+}
+ 
 .shelf-title {
     margin-bottom: var(--spacing-lg);
 }
-
+ 
+/* Controles de paginação */
+.shelf-controls {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+}
+ 
+.shelf-controls[hidden] {
+    display: none;
+}
+ 
+.shelf-nav {
+    width: 2rem;
+    height: 2rem;
+    border: 0;
+    border-radius: var(--border-radius-sm);
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--color-text-primary);
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background var(--transition-fast), opacity var(--transition-fast);
+}
+ 
+.shelf-nav:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.18);
+}
+ 
+.shelf-nav:focus-visible {
+    outline: 2px solid var(--color-text-primary);
+    outline-offset: 2px;
+}
+ 
+.shelf-nav:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+ 
+/* Área visível e trilho deslizante */
 .shelf-games {
-
+ 
     display: flex;
     align-items: center;
     gap: var(--spacing-xs);
     padding: var(--spacing-sg);
-
+    transform: translateX(calc(var(--shelf-offset, 0px) * -1));
+    transition: transform var(--transition-medium);
+    will-change: transform;
 }
+ 
+.viewport {
+    overflow: hidden;
+    touch-action: pan-y; /* mantém a rolagem vertical da página no touch */
+}
+ 
+.viewport.is-pageable {
+    cursor: grab;
+}
+ 
+/* Durante o arrasto o trilho acompanha o ponteiro sem animação */
+.shelf.is-dragging .shelf-games {
+    transition: none;
+}
+ 
+.shelf.is-dragging .viewport {
+    cursor: grabbing;
+    user-select: none;
+}
+ 
+@media (prefers-reduced-motion: reduce) {
+    .shelf-games {
+        transition: none;
+    }
+}
+ 
